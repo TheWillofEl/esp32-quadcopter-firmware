@@ -1,0 +1,48 @@
+Designator,Quantity,Description,Manufacturer,Part number
+"C1, C12, C25",3,"Capacitor, 10uF 10V X5R 0603",Yageo,CC0603KRX5R6BB106
+C6,1,"Capacitor, 100nF 25V X7R 0603",Vishay,VJ0603Y104KXJAP
+C7,1,"Capacitor, 4.7uF 16V X5R 0603",Taiyo Yuden,EMK107ABJ475KA-T
+C8,1,"Capacitor, 100nF 200V X7R 1206",AVX,12062C104K4Z2A
+C9,1,"Capacitor, 2.2nF 50V C0G 0805",KEMET,C0805C222J5GACTU
+"C10, C13, C14, C19",4,"Capacitor, 100nF 16V X7R 0603",AVX,0603YC104KAZ2A
+C11,1,"Capacitor, 10nF 100V C0G 0805",Murata,GRM2165C2A103JA01J
+"C15, C16, C17, C18, C26, C27",6,"Capacitor, 1uF 50V X7R 1206",Samsung,CL31B105KBHNNNE
+C20,1,"Capacitor, 4.7uF 10V 0805",KEMET,C0805C475K8RACTU
+C23,1,"Capacitor, 4.7uF 16V X5R 0603",Yageo,CC0603KRX5R7BB475
+C24,1,"Capacitor, 10uF 10V X5R 0603",TDK,C1608X5R1A106K080AC
+D1,1,"Schottky diode, 20V 5A",Rohm,RSX501L-20TE25
+"D2, D3, D4, D5",4,"Schottky diode, 40V 2A",Nexperia,"PMEG4020ER,115"
+D6,1,"USB ESD protection, 4 channels",Nexperia,"IP4234CZ6,125"
+J1,1,USB-C receptacle,JAE,DX07S016JA1R1500
+J2,1,"Battery connector, 2-pin",Molex,105313-1102
+"J3, J4, J5, J6",4,"5-pin header, 2 mm",Samtec,TMM-105-03-G-S
+"J7, J8, J9, J10",4,"Motor connector, 2-pin, 2 mm",Samtec,TMM-102-04-G-S
+"LED1, LED2, LED5",3,Red LED 0805,Wurth,150080SS75000
+"LED3, LED6",2,Blue LED 0603,Wurth,150060BS75000
+LED4,1,Green LED 0805,Kingbright,APHCM2012CGCK-F01
+LED7,1,White LED 0603,Vishay,VLMW1300-GS08
+"R1, R2",2,"Resistor, 5.1k 1% 0603",Yageo,AF0603FR-075K1L
+"R3, R8, R26, R27",4,"Resistor, 100k 1% 0603",Yageo,RC0603FR-07100KL
+R4,1,"Resistor, 470 5% 0603",Panasonic,ERJ-3GEYJ471V
+R5,1,"Resistor, 4.7k 1% 0603",,TFCR0603-10W-C-4701FT-1K
+"R9, R10",2,"Resistor, 1k 0.1% 1206",Yageo,AT1206BRD071KL
+"R11, R12, R13",3,"Resistor, 1k 1% 0603",Yageo,AC0603FR-071KL
+"R14, R16",2,"Resistor, 10k 0.5% 0805",Yageo,AT0805DRE0710KL
+R15,1,"Resistor, 4.7k 1% 1206",Yageo,RC1206FR-134K7L
+"R17, R18, R19, R22, R23, R24, R25",7,"Resistor, 10k 1% 0603",Yageo,RC0603FR-0710KL
+"R20, R21",2,"Resistor, 10k 5% 1206",Vishay,CRCW120610K0JNEA
+R28,1,"Resistor, 1k 0.25W 1206",Yageo,RC1206JR-101KL
+R31,1,"Resistor, 20k 5% 0603",Vishay,CRCW060320K0JNEA
+"R32, R34, R35",3,"Resistor, 500 0.1% 0603",Yageo,RT0603BRC07500RL
+R33,1,"Resistor, 10k 0.5% 0603",Yageo,AC0603DR-0710KL
+SW1,1,Slide switch,Shouhan,MS-22D18G2ROHS
+"SW2, SW3",2,Push button,TE Connectivity,FSM4JSMATR
+"T1, T2, T3, T4",4,"N-channel MOSFET, 30V 5.8A",Diodes Inc,DMN3042L-13
+"TP1, TP2, TP3, TP4",4,"Test point, black",Keystone,5011
+U1,1,"P-channel MOSFET, 30V",Alpha & Omega,AO3401A
+U2,1,"3.3V regulator, 600mA",Diodes Inc,AP2112K-3.3TRG1
+U3,1,Li-ion charger,Microchip,MCP73871-1CAI/ML
+U5,1,USB to serial bridge,Silicon Labs,CP2102N-A02-GQFN24R
+U6,1,"Dual N-channel MOSFET, 60V",Infineon,2N7002DWH6327XTSA1
+U7,1,6-axis motion sensor,TDK InvenSense,MPU-6050
+U8,1,ESP32-S3 module,Espressif,ESP32-S3-WROOM-1-N8
